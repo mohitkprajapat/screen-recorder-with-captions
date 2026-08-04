@@ -1,0 +1,16 @@
+[project]
+name = "screen-grab"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "dotenv>=0.9.9",
+    "groq>=1.6.0",
+    "mss>=10.2.0",
+    "numpy>=2.4.6",
+    "opencv-python>=5.0.0.93",
+    "pillow>=12.3.0",
+    "pyautogui>=0.9.54",
+    "pynput>=1.8.2",
+]
